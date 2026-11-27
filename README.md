@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Luiz 👋
+**Embedded Firmware Engineer** — STM32 · ESP32 · Rust · CAN bus
 
-<!--
-**kakasten/kakasten** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I design and build hardware + firmware for sensing and data acquisition,
+and I document everything. Based in Brazil, available for remote contracts.
 
-Here are some ideas to get you started:
+## What I work with
+- **MCUs:** STM32, ESP32
+- **Languages:** Rust, C
+- **Protocols:** CAN, I²C, SPI, UART
+- **Hardware:** KiCad, sensor conditioning, bench validation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+- **[Datalogger](https://github.com/kakasten/Datalogger)** — Distributed
+  data acquisition platform (Master/Slave over CAN) for Formula SAE vehicles.
+  
+## Open to
+Firmware development, maintenance retainers, board bring-up, and code reviews.
+
+📫 [LinkedIn](https://www.linkedin.com/in/luiz-fernando-silv%C3%A9rio-felisbino-2109ab216/)
